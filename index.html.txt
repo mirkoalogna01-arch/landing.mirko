@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mirko Alogna — Cresci Da Te</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- LOADER -->
+<div id="loader">
+  <div id="loader-word">CRESCI</div>
+  <div id="loader-bar-wrap"><div id="loader-bar"></div></div>
+</div>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">Mirko Alogna</span>
+  <a href="#contatto" class="nav-cta">Entra nel team →</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-tag">📲 Dal tuo Instagram — benvenuto</div>
+    <div class="hero-title">
+      <span class="line1"><span class="glitch" data-text="CRESCI">CRESCI</span></span>
+      <span class="line2">DA</span>
+      <span class="line3">TE.</span>
+    </div>
+    <p class="hero-desc">Non ti vendo un sogno. Ti mostro un sistema che funziona — <strong>viaggi, relazioni, educazione finanziaria, libertà.</strong></p>
+    <div class="hero-actions">
+      <a href="#contatto" class="btn-primary">Voglio cambiare</a>
+      <a href="#cosa-faccio" class="btn-ghost">Scopri prima ↓</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- COSA FACCIO -->
+<section class="section what-section" id="cosa-faccio">
+  <div class="section-inner">
+    <p class="section-label sr">Di cosa mi occupo</p>
+    <h2 class="section-title sr">DI COSA<br/>MI OCCUPO?</h2>
+    <div class="what-grid">
+      <div class="sr-l">
+        <p class="what-body">
+          Lavoro nel <b>Network Marketing</b> — un modello basato sulle relazioni umane, sulla fiducia e sulla duplicazione.<br/><br/>
+          Non sono un venditore. Sono qualcuno che ha trovato un sistema e aiuta altri a farlo funzionare per sé.
+          <br/><br/>
+          Il mio focus? <b>Costruire persone prima che reti.</b>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINALE -->
+<section class="cta-section" id="contatto">
+  <h2 class="cta-title sr">CAMBIA<br/><span style="color:var(--blue)">TUTTO</span><br/>ORA.</h2>
+  <div class="form-stack sr">
+    <input type="text" placeholder="Il tuo nome"/>
+    <input type="email" placeholder="Email"/>
+    <input type="tel" placeholder="Numero WhatsApp"/>
+    <button class="btn-send" id="send-btn">INVIA — VOGLIO CAMBIARE</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+// Loader semplice
+const loader = document.getElementById('loader');
+window.addEventListener('load',()=>{
+  loader.style.display='none';
+});
+
+// Send button
+document.getElementById('send-btn').addEventListener('click',function(){
+  alert('Grazie! Ti scriverò presto.');
+});
